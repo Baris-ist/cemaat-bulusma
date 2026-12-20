@@ -11,7 +11,7 @@
 </head>
 <body>
 <h1>Cemaat Buluşma — Gizlilik Politikası</h1>
-<p>Son güncelleme: 12 Aralık 2026</p>
+<p>Son güncelleme: 20 Aralık 2026</p>
 
 <p>Cemaat Buluşma, iş yerinde ve yakın çevrede namaz vakitlerinde bir araya
 gelmeyi kolaylaştıran bir uygulamadır. Bu sayfa, uygulamanın hangi bilgileri
@@ -21,8 +21,14 @@ neden kullandığını açıklar.</p>
 <ul>
   <li><b>Adın:</b> Uygulamaya girerken yazdığın isim. Katıldığın odadaki
     kişilere görünür.</li>
-  <li><b>Anonim kullanıcı kimliği:</b> Telefon numarası, e-posta ya da şifre
-    istemeyiz. Firebase Authentication rastgele bir kimlik oluşturur.</li>
+  <li><b>Kullanıcı kimliği:</b> Telefon numarası ya da şifre istemeyiz.
+    Firebase Authentication rastgele (anonim) bir kimlik oluşturur.</li>
+  <li><b>Google ile giriş (isteğe bağlı):</b> Google hesabınla girersen ya da
+    hesabını Google'a bağlarsan Firebase Authentication, Google hesabının
+    e-posta adresini, adını ve kimliğini alır. E-posta adresin başka
+    kullanıcılara gösterilmez; yalnızca hesabını tanımak ve gönderdiğin
+    istek/öneri/şikâyete yanıt verebilmek için kullanılır. Adın, odalarda
+    görünen ad olarak kullanılabilir.</li>
   <li><b>Oda bilgileri:</b> Kurduğun odanın adı, konumu (enlem/boylam),
     alanı ve açılacağı vakitler; katıldığın odalar ve seçtiğin durumlar
     (ör. "Hazırlanıyor · ~7 dk"). Bunlar odadaki kişilere ve yakındaki
@@ -33,6 +39,16 @@ neden kullandığını açıklar.</p>
     konumu kaydedilir.</li>
   <li><b>Seçtiğin il/ilçe:</b> Namaz vakitlerini almak için Aladhan
     hizmetine (api.aladhan.com) gönderilir.</li>
+  <li><b>Hava durumu:</b> Konum izni verdiysen, telefonun bildiği son konum
+    yaklaşık 1 km'ye yuvarlanarak (enlem/boylam, iki ondalık basamak) Norveç
+    Meteoroloji Enstitüsü'nün hava durumu hizmetine (MET Norway, api.met.no)
+    gönderilir. Adın ya da kimliğin gönderilmez. Konum izni yoksa hava
+    durumu gösterilmez. Ayrıntılar:
+    <a href="https://www.met.no/en/About-us/privacy">MET Norway gizlilik</a>.</li>
+  <li><b>İstek, öneri ve şikâyet:</b> Ayarlar'dan gönderdiğin yazı, türü,
+    adın, kullanıcı kimliğin, isteğe bağlı yazdığın iletişim bilgisi ve
+    Google ile girdiysen e-posta adresin Firebase'e kaydedilir. Bunları
+    yalnızca uygulama sahibi okur; diğer kullanıcılar göremez.</li>
   <li><b>Reklam:</b> Uygulama Google AdMob ile reklam gösterir. AdMob
     (Google Mobile Ads SDK) şunları toplayıp Google'a gönderir: reklam
     kimliği ve diğer cihaz kimlikleri, IP adresinden çıkarılan yaklaşık
@@ -66,7 +82,8 @@ adresine "Veri silme isteği" konulu bir e-posta gönder; uygulamada
 kullandığın adı ve katıldığın ya da kurduğun odaların adlarını yaz. Bu
 kayıtlar en geç 30 gün içinde silinir ve sana yanıt verilir.</p>
 <p><b>Saklama süreleri:</b> Adın, oda ve durum kayıtların sen silene kadar
-saklanır; silindikten sonra yedek tutulmaz. Durumlar yalnızca o namaz
+saklanır; istek/öneri/şikâyet kayıtları yukarıdaki adrese e-postayla
+silinmesini isteyene kadar saklanır; silindikten sonra yedek tutulmaz. Durumlar yalnızca o namaz
 vaktinin oturumunda geçerlidir. Telefondaki ayarlar uygulamayı
 kaldırınca silinir. AdMob'un topladığı veriler Google'ın kendi saklama
 kurallarına göre tutulur.</p>
