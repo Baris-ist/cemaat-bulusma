@@ -3,12 +3,149 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cemaat Buluşma</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;line-height:1.55;color:#123F30;background:#EDF6F0}</style>
+<title>Cemaat Buluşma: namaz vaktinde cemaatle buluş</title>
+<meta name="description" content="Mescitte kimin olduğunu gör, namaza birlikte dur. Namaz vakitleri, kıble ve Kur'ân-ı Kerîm aynı uygulamada.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Cemaat Buluşma">
+<meta property="og:description" content="Mescitte kimin olduğunu gör, namaza birlikte dur. Namaz vakitleri, kıble ve Kur'ân-ı Kerîm aynı uygulamada.">
+<meta property="og:url" content="https://baris-ist.github.io/cemaat-bulusma/">
+<meta property="og:image" content="https://baris-ist.github.io/cemaat-bulusma/gorsel/kapak.jpg">
+<link rel="icon" href="gorsel/simge.png">
+<style>
+  :root{--zemin:#EDF6F0;--koyu:#123F30;--zumrut:#1E6B52;--nane:#A8E2C2;--cizgi:#CFE5D8;--soluk:#46685B}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--zemin);color:var(--koyu);font:17px/1.6 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif}
+  .ic{max-width:1040px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+  h2{font-size:clamp(1.5rem,4.5vw,2rem)}
+  p{margin:.6em 0 0}
+  a{color:var(--zumrut)}
+  a:focus-visible,summary:focus-visible{outline:3px solid #C77A12;outline-offset:3px;border-radius:6px}
+  header{background:var(--koyu);color:#fff;padding:28px 0 0;overflow:hidden}
+  .marka{display:flex;align-items:center;gap:12px;font-weight:700}
+  .marka img{width:44px;height:44px;border-radius:11px}
+  .ust{display:grid;gap:32px;padding-top:36px}
+  h1{font-size:clamp(2.1rem,8vw,3.4rem);letter-spacing:-.02em}
+  .ust p{color:#D5EBDF;font-size:1.1rem;max-width:34em}
+  .dugme{display:inline-block;margin-top:22px;padding:14px 24px;border-radius:14px;background:var(--nane);color:var(--koyu);font-weight:700;text-decoration:none}
+  .dugme.koyu{background:var(--zumrut);color:#fff}
+  .kucuk{font-size:.93rem!important}
+  .telefon{display:block;width:100%;height:auto;border-radius:26px;border:7px solid #0B2A20;background:#0B2A20}
+  header .telefon{width:min(300px,78%);margin:0 auto -110px;border-color:#2B6A54}
+  section{padding:60px 0 0}
+  .ozellik{display:grid;gap:22px;align-items:center;padding-top:44px}
+  .ozellik .telefon{width:min(270px,74%);margin:0 auto}
+  .ozellik h3{font-size:1.35rem}
+  .guven{background:#fff;border:1px solid var(--cizgi);border-radius:22px;padding:28px 22px;margin-top:60px}
+  dl{margin:18px 0 0}
+  dt{font-weight:700;margin-top:16px}
+  dd{margin:2px 0 0;color:var(--soluk)}
+  ol{padding-left:1.3em;margin:16px 0 0}
+  li{margin:.5em 0;padding-left:.3em}
+  details{border-top:1px solid var(--cizgi);padding:14px 0}
+  details:last-of-type{border-bottom:1px solid var(--cizgi)}
+  summary{cursor:pointer;font-weight:600}
+  footer{margin-top:64px;padding:26px 0 40px;border-top:1px solid var(--cizgi);color:var(--soluk);font-size:.95rem}
+  @media(min-width:760px){
+    .ust{grid-template-columns:1.25fr 1fr;align-items:center}
+    .ust .yazi{padding-bottom:60px}
+    .ozellik{grid-template-columns:1fr 1fr;gap:56px}
+    .ozellik.ters .telefon{order:2}
+    .guven{padding:40px}
+    dl{display:grid;grid-template-columns:1fr 1fr;gap:4px 40px}
+  }
+</style>
 </head>
 <body>
-<h1>Cemaat Buluşma</h1>
-<p>İş yerinde ve yakın çevrede namaz vakitlerinde cemaatle buluşmayı kolaylaştıran uygulama.</p>
-<p><a href="gizlilik.html">Gizlilik Politikası</a></p>
+<header>
+  <div class="ic">
+    <div class="marka"><img src="gorsel/simge.png" alt="" width="44" height="44">Cemaat Buluşma</div>
+    <div class="ust">
+      <div class="yazi">
+        <h1>Namazı cemaatle kılalım</h1>
+        <p>Mescitte kim var, kim geliyor? İş yerinde, okulda ya da mahallede bir
+        oda kur, arkadaşların durumunu bildirsin, namazı birlikte kılın.</p>
+        <a class="dugme" href="#kurulum">Uygulamayı dene</a>
+        <p class="kucuk">Android için, ücretsiz. Google Play'de test aşamasında.</p>
+      </div>
+      <img class="telefon" src="gorsel/oda.jpg" width="720" height="1480"
+        alt="Oda ekranı: Ahmet hazırlanıyor, Mehmet abdest alıyor, Yusuf mescitte, Emre çalışıyor">
+    </div>
+  </div>
+</header>
+
+<main class="ic">
+  <section>
+    <h2>Namazla ilgili ihtiyacın olanlar bir arada</h2>
+    <div class="ozellik">
+      <img class="telefon" src="gorsel/vakit.jpg" width="720" height="1480" loading="lazy" alt="Vakitler ekranı: sabahtan yatsıya günün vakitleri">
+      <div>
+        <h3>Namaz vakitleri</h3>
+        <p>81 il ve ilçeleri için günün vakitleri. Vakitten önce hatırlatma,
+        istersen alarm, ana ekranda geri sayan bir pencere.</p>
+        <p>İşrak, kuşluk, evvâbîn ve gece namazı saatleri ile kıble pusulası da var.</p>
+      </div>
+    </div>
+    <div class="ozellik ters">
+      <img class="telefon" src="gorsel/kuran.jpg" width="720" height="1480" loading="lazy" alt="Mushaf sayfası: Âl-i İmrân sûresinin başı, kaldığın yerde yeşil ayraç">
+      <div>
+        <h3>Kur'ân-ı Kerîm</h3>
+        <p>604 sayfa, iki ayrı yazı. Sayfayı parmaklarınla büyüt, kaldığın
+        kelimeye ayraç koy, sûreyi adıyla bul. İnternetsiz de okunur.</p>
+      </div>
+    </div>
+    <div class="ozellik">
+      <img class="telefon" src="gorsel/gunler.jpg" width="720" height="1480" loading="lazy" alt="Takvim ekranı: Hicri tarih, mübarek günler ve resmi tatiller">
+      <div>
+        <h3>Mübarek gün ve geceler</h3>
+        <p>Kandiller, bayramlar, resmi tatiller ve Hicri takvim. Hangisine kaç
+        gün kaldığını görürsün.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="guven">
+    <h2>Güvenli mi? Bilmen gerekenler</h2>
+    <dl>
+      <div><dt>Google Play'den kurulur</dt><dd>Dışarıdan dosya yüklemezsin. Her sürüm yayınlanmadan önce Google'ın incelemesinden geçer.</dd></div>
+      <div><dt>Telefon numarası ve kart bilgisi istemez</dt><dd>Yalnızca adını yazman yeter. İstersen Google hesabınla da girebilirsin.</dd></div>
+      <div><dt>Konumu neden soruyor?</dt><dd>Yakındaki odaları bulmak ve kıbleyi göstermek için. Kurduğun odanın yeri kaydedilir, senin anlık konumun kaydedilmez. Hava durumu için konumun yaklaşık 1 km'ye yuvarlanıp adın olmadan hava durumu hizmetine gönderilir.</dd></div>
+      <div><dt>Başkaları neyi görür?</dt><dd>Bir odaya katılırsan adını ve seçtiğin durumu, odadakiler ve odayı yakında görenler görür.</dd></div>
+      <div><dt>Reklam var mı?</dt><dd>Evet, ana ekranın altında küçük bir Google reklamı var. Uygulama böylece ücretsiz kalıyor.</dd></div>
+      <div><dt>Vazgeçersen</dt><dd>Ayarlar'daki "Hesabımı ve verilerimi sil" düğmesi hesabını ve kayıtlarını siler.</dd></div>
+    </dl>
+    <p><a href="gizlilik.html">Gizlilik politikasının tamamı</a></p>
+  </div>
+
+  <section id="kurulum">
+    <h2>Nasıl denerim?</h2>
+    <p>Google, yeni uygulamaları herkese açmadan önce en az 12 kişinin 14 gün
+    boyunca denemesini istiyor. Destek olmak için:</p>
+    <ol>
+      <li>Play Store'da kullandığın Gmail adresini bize yaz. Google testi
+        yalnızca listedeki adreslere açıyor.</li>
+      <li>Listeye eklendiğini öğrenince telefonundan test bağlantısını aç ve
+        test kullanıcısı olmayı kabul et.</li>
+      <li>Aynı sayfadaki bağlantıyla uygulamayı Google Play'den kur.</li>
+      <li>14 gün boyunca testten ayrılma ve uygulamayı ara ara kullan.</li>
+    </ol>
+    <a class="dugme koyu" href="mailto:cemaatbulusma@gmail.com?subject=Teste%20kat%C4%B1lmak%20istiyorum&amp;body=Play%20Store%27da%20kulland%C4%B1%C4%9F%C4%B1m%20Gmail%20adresi%3A%20">Gmail adresini gönder</a>
+    <p>Listeye eklendin mi? <a href="https://play.google.com/apps/testing/com.cemaatbulusma.app">Test bağlantısını aç</a></p>
+  </section>
+
+  <section>
+    <h2>Sık sorulanlar</h2>
+    <div style="margin-top:18px">
+      <details><summary>Bağlantı "uygulama kullanılamıyor" diyor</summary><p>Gmail adresin listede olmayabilir ya da telefonunda başka bir Google hesabı açık olabilir. Bize yazdığın hesaba geçip yeniden dene.</p></details>
+      <details><summary>Bir odaya katılmak zorunda mıyım?</summary><p>Hayır. Vakitleri, kıbleyi, takvimi ve Kur'ân'ı odaya katılmadan da kullanabilirsin.</p></details>
+      <details><summary>iPhone'da çalışıyor mu?</summary><p>Şimdilik yalnızca Android telefonlarda çalışıyor.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="ic">
+  Cemaat Buluşma · <a href="mailto:cemaatbulusma@gmail.com">cemaatbulusma@gmail.com</a> · <a href="gizlilik.html">Gizlilik</a>
+</div></footer>
 </body>
 </html>
