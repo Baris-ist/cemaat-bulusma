@@ -29,6 +29,10 @@
   h1{font-size:clamp(2.1rem,8vw,3.4rem);letter-spacing:-.02em}
   .ust p{color:#D5EBDF;font-size:1.1rem;max-width:34em}
   .dugme{display:inline-block;margin-top:22px;padding:14px 24px;border-radius:14px;background:var(--nane);color:var(--koyu);font-weight:700;text-decoration:none}
+  header .kucuk a{color:var(--nane)}
+  .adim{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+  .adim li{margin:0;padding:20px;background:#fff;border:1px solid var(--cizgi);border-radius:18px}
+  .adim .dugme{margin-top:14px}
   .dugme.koyu{background:var(--zumrut);color:#fff}
   .kucuk{font-size:.93rem!important}
   .telefon{display:block;width:100%;height:auto;border-radius:26px;border:7px solid #0B2A20;background:#0B2A20}
@@ -66,8 +70,9 @@
         <h1>Namazı cemaatle kılalım</h1>
         <p>Mescitte kim var, kim geliyor? İş yerinde, okulda ya da mahallede bir
         oda kur, arkadaşların durumunu bildirsin, namazı birlikte kılın.</p>
-        <a class="dugme" href="#kurulum">Uygulamayı dene</a>
+        <a class="dugme" href="#kurulum">Uygulamayı indir</a>
         <p class="kucuk">Android için, ücretsiz. Google Play'de test aşamasında.</p>
+        <p class="kucuk">Test listesindeysen: <a href="https://play.google.com/store/apps/details?id=com.cemaatbulusma.app">Google Play'de aç</a></p>
       </div>
       <img class="telefon" src="gorsel/oda.jpg" width="720" height="1480"
         alt="Oda ekranı: Ahmet hazırlanıyor, Mehmet abdest alıyor, Yusuf mescitte, Emre çalışıyor">
@@ -119,25 +124,29 @@
   </div>
 
   <section id="kurulum">
-    <h2>Nasıl denerim?</h2>
+    <h2>Nasıl indiririm?</h2>
     <p>Google, yeni uygulamaları herkese açmadan önce en az 12 kişinin 14 gün
-    boyunca denemesini istiyor. Destek olmak için:</p>
-    <ol>
-      <li>Play Store'da kullandığın Gmail adresini bize yaz. Google testi
-        yalnızca listedeki adreslere açıyor.</li>
-      <li>Listeye eklendiğini öğrenince telefonundan test bağlantısını aç ve
-        test kullanıcısı olmayı kabul et.</li>
-      <li>Aynı sayfadaki bağlantıyla uygulamayı Google Play'den kur.</li>
-      <li>14 gün boyunca testten ayrılma ve uygulamayı ara ara kullan.</li>
+    boyunca denemesini istiyor. Bu yüzden şimdilik üç adım var:</p>
+    <ol class="adim">
+      <li><h3>1. Gmail adresini gönder</h3>
+        <p>Play Store'da kullandığın adresi yaz. Google testi yalnızca
+        listedeki adreslere açıyor; eklenince sana haber veririz.</p>
+        <a class="dugme koyu" href="mailto:cemaatbulusma@gmail.com?subject=Teste%20kat%C4%B1lmak%20istiyorum&amp;body=Play%20Store%27da%20kulland%C4%B1%C4%9F%C4%B1m%20Gmail%20adresi%3A%20">Gmail adresini gönder</a></li>
+      <li><h3>2. Teste katıl</h3>
+        <p>Listeye eklendikten sonra telefonundan aç ve test kullanıcısı
+        olmayı kabul et.</p>
+        <a class="dugme koyu" href="https://play.google.com/apps/testing/com.cemaatbulusma.app">Teste katıl</a></li>
+      <li><h3>3. Uygulamayı indir</h3>
+        <p>Teste katıldıktan sonra Google Play'den kur. 14 gün boyunca testten
+        ayrılma ve uygulamayı ara ara kullan.</p>
+        <a class="dugme koyu" href="https://play.google.com/store/apps/details?id=com.cemaatbulusma.app">Google Play'den indir</a></li>
     </ol>
-    <a class="dugme koyu" href="mailto:cemaatbulusma@gmail.com?subject=Teste%20kat%C4%B1lmak%20istiyorum&amp;body=Play%20Store%27da%20kulland%C4%B1%C4%9F%C4%B1m%20Gmail%20adresi%3A%20">Gmail adresini gönder</a>
-    <p>Listeye eklendin mi? <a href="https://play.google.com/apps/testing/com.cemaatbulusma.app">Test bağlantısını aç</a></p>
   </section>
 
   <section>
     <h2>Sık sorulanlar</h2>
     <div style="margin-top:18px">
-      <details><summary>Bağlantı "uygulama kullanılamıyor" diyor</summary><p>Gmail adresin listede olmayabilir ya da telefonunda başka bir Google hesabı açık olabilir. Bize yazdığın hesaba geçip yeniden dene.</p></details>
+      <details><summary>Bağlantı "uygulama kullanılamıyor" ya da "bulunamadı" diyor</summary><p>Önce 2. adımdaki "Teste katıl" düğmesine basmış olmalısın. Bastıysan Gmail adresin listede olmayabilir ya da telefonunda başka bir Google hesabı açık olabilir. Bize yazdığın hesaba geçip yeniden dene.</p></details>
       <details><summary>Bir odaya katılmak zorunda mıyım?</summary><p>Hayır. Vakitleri, kıbleyi, takvimi ve Kur'ân'ı odaya katılmadan da kullanabilirsin.</p></details>
       <details><summary>iPhone'da çalışıyor mu?</summary><p>Şimdilik yalnızca Android telefonlarda çalışıyor.</p></details>
     </div>
